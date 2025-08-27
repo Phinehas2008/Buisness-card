@@ -1,0 +1,23 @@
+.ph{
+    width: 150px;
+    height: 180px;
+}
+.btts{
+  padding: 20px;
+  display: flex;
+  width: 400px;
+  margin: 0 auto;
+  justify-content: space-around;
+  background: #ddebf8;
+  border-bottom: 8px solid #d8cefe;
+  
+}
+body {
+    padding: 20px;
+       
+}
+.details {
+    text-align: center;
+    color: #2b2839;
+    font-family: verdana, geneva, sans serif;
+}
